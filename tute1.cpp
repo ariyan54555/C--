@@ -2,6 +2,6 @@
 
 int main()
 { 
-    std::cout<<"Manisha I love u so mmuch";
+    std::cout<<"Hello World"<<std::endl;
     return 0;
 }

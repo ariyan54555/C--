@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() {
-    cout << "Hello Manisha I love you" << endl;
+    cout << "Hello, World!" << endl;
     return 0;
 }
